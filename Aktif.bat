@@ -1,0 +1,1 @@
+D:\ngrok\ngrok.exe ngrok http --url=adapted-wahoo-sunny.ngrok-free.app 80

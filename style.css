@@ -1,0 +1,161 @@
+body {
+   margin: 0;
+   padding: 0;
+   background: #90caf9 ; ;
+   background-size: cover;
+   background-position: center;
+   background-repeat: no-repeat;
+   background-attachment: fixed;
+   font-family: sans-serif;
+
+ }
+
+nav a {
+        color: #fff;
+        text-decoration: none;
+        padding: 10px;
+        display: inline-block;
+    }
+    nav a:hover {
+        background-color: red;
+    }
+    .fixed-header,
+    .fixed-footer {
+        width: 100%;
+        position: fixed;
+        background: #333;
+        padding: 10px;
+        color: #fff;
+    }
+    .fixed-header {
+        top: 0;
+    }
+ 
+    .fixed-footer {
+        bottom: 0;
+        text-align: center;
+    }
+    .content {
+        woxidth: 100%;
+        padding-top: 60px;
+        padding-bottom: 50px;
+    }
+    .content p {
+        line-height: 100px;
+        padding: 10px;
+    }
+
+ .login {
+   position: fixed;
+   top: 50%;
+   left: 50%;
+   transform: translate(-30%, -50%);
+   background: rgba(4, 29, 23, 0.5);
+   padding: 50px;
+   width: 270px;
+   box-shadow: 0px 0px 25px 10px black;
+   border-radius: 15px;
+ }
+ .avatar {
+   font-size: 30px ;
+   background: #E59866;
+   width: 50px;
+   height: 50px;
+   line-height: 50px;
+   position: fixed;
+   left: 50%;
+   top: 0;
+   transform: translate(-50%, -50%);
+   text-align: center;
+   border-radius: 50%;
+ }
+ .login h2 {
+   text-align: center;
+   color: white;
+   font-size: 30px;
+   font-family: sans-serif;
+   letter-spacing: 3px;
+   padding-top: 0;
+   margin-top: -20px;
+ }
+ .box-login {
+   margin-left: 10px;
+   margin-bottom: 20px;
+   background: none;
+  
+   padding: 10px 0;
+ }
+ .box-login i {
+   font-size: 23px;
+   color: white;
+   padding: 5px 0;
+ }
+ .box-login input {
+   width: 85%;
+   padding: 5px 0;
+   background: none;
+   border: none;
+   outline: none;
+   color: white;
+   font-size: 18px;
+ }
+ .box-login input::placeholder {
+   color: white;
+ }
+ .btn-login
+ .box-login input:hover{
+   background: rgba(10, 10, 10,s 0.5);
+ }
+ .btn-login {
+   margin-left: 10px;
+   margin-bottom: 20px;
+   background: black;
+   border: 1px solid black;
+   width: 80.5%;
+   padding: 10px;
+   color: black;
+   font-size: 18px;
+   letter-spacing: 3px;
+   cursor: pointer;
+   }
+ .btn-login:hover{
+   background: rgba(12, 30, 15, 0.5);
+ }
+ .bottom {
+   margin-left: 10px;
+   margin-right: 10px;
+   display: flex;
+   justify-content: space-between;
+ }
+ .bottom a {
+   color: white;
+   font-size: 15px;
+   text-decoration: none;
+ }
+ .bottom a:hover {
+ text-decoration: underline;
+ }
+
+.product-card{
+    transition:.3s;
+    border-radius:15px;
+}
+
+.product-card:hover{
+    transform:translateY(-5px);
+}
+
+.product-img{
+    height:180px;
+    object-fit:cover;
+    border-radius:15px 15px 0 0;
+    background:#f8f9fa;
+}
+
+.card-body{
+    padding:12px;
+}
+
+.card-footer{
+    padding:10px;
+}
